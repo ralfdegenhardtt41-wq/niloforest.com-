@@ -23,7 +23,7 @@ const { title, description, ogImage, schema, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const og = await getImage({ src: ogImage ?? ogDefault, width: 1200, height: 630, format: 'jpeg' });
 const ogUrl = new URL(og.src, SITE.url).href;
-const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.shortName}`;
 
 const orgSchema = {
   '@context': 'https://schema.org',
