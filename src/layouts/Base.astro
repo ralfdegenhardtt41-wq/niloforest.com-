@@ -30,6 +30,8 @@ const orgSchema = {
   telephone: SITE.phone,
   description: SITE.tagline,
   image: ogUrl,
+  foundingDate: SITE.foundedIso,
+  foundingLocation: { '@type': 'Place', name: 'Aesch ZH, Switzerland' },
   founder: SITE.founders.map((f) => ({ '@type': 'Person', name: f.name })),
   address: {
     '@type': 'PostalAddress',

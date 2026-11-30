@@ -5,7 +5,12 @@ export const SITE = {
   email: 'ralf@niloforest.com',
   phone: '+41 79 681 21 06',
   phoneHref: 'tel:+41796812106',
-  legalForm: 'Association under Swiss law, in formation (Art. 60 ff. Swiss Civil Code)',
+  legalForm: 'Association under Swiss law (Art. 60 ff. Swiss Civil Code)',
+  founded: '1 August 2026',
+  foundedIso: '2026-08-01',
+  board: 'Ralf Degenhardt (President and Treasurer), Bernardo Niunguta Mpova (Secretary)',
+  members: 'Three active members: Ralf Degenhardt, Bernardo Niunguta Mpova, Benjamin Wagner',
+  statutesHref: '/downloads/FONF_Statuten.pdf',
   address: {
     street: 'Chilegässli 12A',
     postalCode: '8904',

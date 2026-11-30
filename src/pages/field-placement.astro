@@ -312,7 +312,7 @@ const faqSchema = {
       <div class="s-head">
         <span class="eyebrow">Who we are and what you can check</span>
         <h2>Two founders, one forest, an address and a phone number</h2>
-        <p class="lead">Friends of Nilo Forest is a small Swiss association in formation. Here is what stands behind the placement and how to verify it.</p>
+        <p class="lead">Friends of Nilo Forest is a small Swiss association, founded on 1 August 2026. Here is what stands behind the placement and how to verify it.</p>
       </div>
       <div class="cred">
         <div class="card">
@@ -320,22 +320,20 @@ const faqSchema = {
           <div class="founders">
             <div class="founder">
               <div class="photo" style="border:0"><Image src={ralf} alt="Ralf Degenhardt, founder of Friends of Nilo Forest" width={192} height={240} format="webp" quality={78} loading="lazy" /></div>
-              <div><h4>Ralf Degenhardt</h4><p>Founder. Contact for placements, applications and families.</p></div>
+              <div><h4>Ralf Degenhardt</h4><p>Founder. President and Treasurer. Contact for placements, applications and families.</p></div>
             </div>
-            <div class="founder">
-              <div class="photo">Photo<br />Benjamin Wagner<br />400 × 500 px</div>
-              <!-- TODO: Foto Benjamin Wagner (Hochformat, 400x500 px, WebP) -->
-              <div><h4>Benjamin Wagner</h4><p>Co-founder.</p></div>
+            <div class="founder no-photo">
+              <div><h4>Benjamin Wagner</h4><p>Co-founder. Active member.</p></div>
             </div>
           </div>
-          <p style="margin-top:1.2rem">As operators of the Nilo Forest Lodge at the reserve boundary, we saw the pressures on the forest at first hand. Friends of Nilo Forest was founded to work on its protection. The association's only purpose is the Nilo Nature Forest Reserve.</p>
+          <p style="margin-top:1.2rem">Ralf Degenhardt owns the Nilo Forest Lodge at the boundary of the reserve. Living and working there, he saw the pressures on the forest at first hand. Friends of Nilo Forest was founded to work on that. The lodge is a private business. The association is a separate legal entity with its own board: {SITE.board}.</p>
         </div>
         <div class="card">
           <h3>Legal form and contact</h3>
           <ul class="contact-lines">
             <li><strong>{SITE.name}</strong></li>
             <li>{SITE.legalForm}</li>
-            <!-- TODO: nach Gründung — Handelsregister-Eintrag und Statuten als PDF verlinken -->
+            <li>Founded {SITE.founded}, {SITE.address.locality} · <a href={SITE.statutesHref}>Statutes (PDF, German)</a></li>
             <li>{SITE.address.street}, {SITE.address.postalCode} {SITE.address.locality}, {SITE.address.country}</li>
             <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
             <li><a href={SITE.phoneHref}>{SITE.phone}</a> (Ralf Degenhardt, Switzerland)</li>
