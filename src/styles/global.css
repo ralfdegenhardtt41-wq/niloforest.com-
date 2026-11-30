@@ -19,6 +19,7 @@ li{margin-bottom:.35em}
 table{border-collapse:collapse;width:100%;font-size:.96rem}
 th,td{text-align:left;padding:.65rem .8rem;border-bottom:1px solid var(--line-green);vertical-align:top}
 th{font-family:var(--sans);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--canopy);font-weight:600}
+sup{font-size:max(.75rem,.8em);line-height:0}
 td.num,th.num{text-align:right;white-space:nowrap}
 .table-wrap{overflow-x:auto}
 .eyebrow{font-family:var(--sans);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--canopy);font-weight:600;margin:0 0 1rem;display:block}

@@ -337,6 +337,8 @@ const faqSchema = {
             <li><strong>{SITE.name}</strong></li>
             <li>{SITE.legalForm}</li>
             <li>Founded {SITE.founded}, {SITE.address.locality} · <a href={SITE.statutesHref}>Statutes (PDF, German)</a></li>
+            <li>Board: {SITE.board}</li>
+            <li>{SITE.members}</li>
             <li>{SITE.address.street}, {SITE.address.postalCode} {SITE.address.locality}, {SITE.address.country}</li>
             <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
             <li><a href={SITE.phoneHref}>{SITE.phone}</a> (Ralf Degenhardt, Switzerland)</li>
@@ -357,7 +359,7 @@ const faqSchema = {
         <div class="card">
           <h3>The Annex and surroundings</h3>
           <div class="photo-grid">
-            <figure><Image src={annexTerrace} alt="Private terrace of the Annex, the placement base at Nilo Forest Lodge" width={1200} format="webp" quality={78} loading="lazy" /><figcaption>Annex and terrace</figcaption></figure>
+            <figure><Image src={annexTerrace} alt="Bathroom of the Annex with shower and washbasin" width={1200} format="webp" quality={78} loading="lazy" /><figcaption>Annex, bathroom</figcaption></figure>
             <figure><Image src={annexInterior} alt="Interior of the Annex with double bed" width={1200} format="webp" quality={78} loading="lazy" /><figcaption>Annex, interior</figcaption></figure>
             <figure><Image src={kitchen} alt="Kitchen in the main house of Nilo Forest Lodge" width={1200} format="webp" quality={78} loading="lazy" /><figcaption>Kitchen in the main house, where lodge staff prepare the meals</figcaption></figure>
           </div>
